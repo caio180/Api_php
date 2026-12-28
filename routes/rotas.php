@@ -11,6 +11,6 @@ if ($method === 'GET' && $url === '/'){
 }
 if($method === 'GET' && $url === '/catalog'){
     $controller = new Controller();
-    $controller->bucar();
+    $controller->buscar();
     exit;
 }

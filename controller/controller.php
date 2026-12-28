@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/../model/model.php';
 class Controller{
-    public function bucar(){
+    public function buscar(){
         $jogos = new Model();
         $jogo = $jogos->JogosDisponiveis();
 
