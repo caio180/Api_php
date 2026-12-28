@@ -2,7 +2,7 @@
 
 ## Sobre o projeto
 
-Este projeto consiste em uma API desenvolvida em PHP puro, baseada no backend da loja virtual de jogos MídiaGamer BR. 
+Este projeto consiste em uma API desenvolvida em PHP puro, baseada no backend da loja virtual de jogos [MídiaGamer BR](https://github.com/caio180/Loja_virtual_games). 
 
 O objetivo é reproduzir uma funcionalidade simples do projeto original, utilizando PHP em vez de TypeScript e Node.js, com a finalidade de praticar a linguagem, trabalhando com lógica de programação, orientação a objetos, manipulação de arrays e construção de respostas JSON, sem o uso de frameworks.
 
