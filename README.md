@@ -26,6 +26,7 @@ Api_php/
 ├── routes/
 │   └── rotas.php
 ├── index.php
+├── LICENSE
 └── README.md
 ```
 
