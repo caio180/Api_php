@@ -21,6 +21,9 @@ O objetivo é reproduzir uma funcionalidade simples do projeto original, utiliza
 Api_php/
 ├── controller/
 │   └── controller.php
+├── img/
+│   └── insomnia.png
+│   └── postman.png
 ├── model/
 │   └── model.php
 ├── routes/
@@ -139,5 +142,13 @@ Com o servidor PHP em execução:
    ```
 
 5. Envie a requisição para visualizar os jogos retornados em formato JSON.
+
+### **Testando com Insomnia**
+
+![Teste da API utilizando Insomnia](/Api_php/img/insomnia.png)
+
+### **Testando com Postman**
+
+![Teste da API utilizando Postman](/Api_php/img/postman.png)
 
 Essas ferramentas permitem testar e verificar o funcionamento da API sem a necessidade de desenvolver uma interface gráfica.
