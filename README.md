@@ -145,10 +145,10 @@ Com o servidor PHP em execução:
 
 ### **Testando com Insomnia**
 
-![Teste da API utilizando Insomnia](/Api_php/img/insomnia.png)
+<img src="img/insomnia.png" alt="Teste no insomnia">
 
 ### **Testando com Postman**
 
-![Teste da API utilizando Postman](/Api_php/img/postman.png)
+<img src="img/postman.png" alt="Teste no postman">
 
 Essas ferramentas permitem testar e verificar o funcionamento da API sem a necessidade de desenvolver uma interface gráfica.
